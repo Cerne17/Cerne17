@@ -1,11 +1,11 @@
 <div align="center">
   <h1 align="center">Hi, I'm Miguel Cerne 👋</h1>
-  <h3 align="center">Software Engineer & Back-end Specialist</h3>
-  
+  <h3 align="center">Software & Data Engineer · Quant Finance Enthusiast</h3>
+
   <p align="center">
-    Building high-performance APIs and scalable web systems.
+    Building data pipelines, reliable back-end systems and tools that use data to solve finance problems.
   </p>
-  
+
   <a href="https://www.linkedin.com/in/miguelcerne/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
@@ -22,13 +22,14 @@
 <details>
   <summary>🇧🇷 <b>Clique aqui para a versão em Português</b></summary>
   <br/>
-  
-  > **Engenheiro de Software focado em sistemas de alta performance.**
+
+  > **Engenheiro de Software e de Dados, apaixonado por finanças quantitativas.**
   >
-  > Atualmente atuo como Pesquisador em Áudio 3D no **LISA-UFRJ** e tenho experiência prévia como Desenvolvedor Back-end na **Fluxo Consultoria** e Pesquisador de ML no **GTA-UFRJ**.
+  > Estudante de Engenharia Eletrônica e de Computação na UFRJ (ênfase em Computação) e estagiário de Engenharia de Software na **JGP**, onde trabalho com infraestrutura de dados de mercado financeiro.
   >
-  > - 🔭 **Foco:** Arquitetura de Software, Back-end (NestJS), DevOps básico e Machine Learning.
-  > - 💼 **Projetos:** Recentemente construí o **SnippetVault** (Full Stack) e otimizei pipelines de dados com TPUs.
+  > - 🔭 **Foco:** Engenharia de Software, Engenharia de Dados, Back-end e finanças quantitativas.
+  > - 💼 **Experiência:** JGP (dados de mercado), Fluxo Consultoria (Back-end com NestJS), pesquisa em ML no **GTA-UFRJ** e em Áudio 3D no **LISA-UFRJ** (🏅 Menção Honrosa na 15ª SIAc/UFRJ).
+  > - 🌱 **Estudando:** Otimização de portfólios (Markowitz e algoritmos genéticos) e sistemas distribuídos.
   > - 📫 **Contato:** miguelcerne.dev@gmail.com
 </details>
 
@@ -36,11 +37,11 @@
 
 ### 🚀 About Me
 
-I am a **Software Engineer** undergraduate at UFRJ with a strong background in **Back-end Development** and **Machine Learning**. My focus is on building production-ready applications using **Clean Architecture** and **Scalable Design Patterns**.
+I'm an **Electrical and Computer Engineering** undergraduate at UFRJ (Computer track) and a **Software Engineering Intern at JGP**, working on financial markets data infrastructure. I like the intersection of **software engineering**, **data engineering** and **quantitative finance**: using data to solve finance problems and designing systems that can't afford to break.
 
-- 🔭 I’m currently working on **3D Audio Simulation Software** at **LISA-UFRJ**.
-- 💼 Previously, I built scalable APIs at **Fluxo Consultoria** and ML models for security at **GTA-UFRJ**.
-- 🌱 I’m currently deepening my knowledge in **Distributed Systems** and **Advanced NestJS Patterns**.
+- 💼 At **JGP**, I build scrapers, data pipelines (Python + MongoDB), time-series charts for the internal data platform and daily monitoring of credit funds (FIDCs).
+- 🧪 Previously: back-end APIs with NestJS at **Fluxo Consultoria**, ML for network security at **GTA-UFRJ** (GuardAI, RNP) and spatial audio for web streaming at **LISA-UFRJ** (🏅 Honorable Mention at the 15th SIAc/UFRJ).
+- 🌱 Currently studying **portfolio optimization** (Markowitz vs. genetic algorithms under transaction costs) and **distributed systems**.
 - ⚡ Fun fact: I use **Neovim** (btw) and I'm a competitive programming enthusiast.
 - 📫 **How to reach me:** miguelcerne.dev@gmail.com
 
@@ -52,10 +53,12 @@ I am a **Software Engineer** undergraduate at UFRJ with a strong background in *
 
 | **Category** | **Technologies** |
 |:---:|:---|
-| **Back-end** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,ts,express,python,cpp" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,ts,js,cpp" /> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi" /> |
+| **Data & ML** | <img src="https://skillicons.dev/icons?i=sklearn,pytorch" /> `Pandas` `NumPy` |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma" /> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,linux,neovim,postman" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,gitlab,linux,neovim,postman" /> |
 
 </div>
 
@@ -65,5 +68,8 @@ I am a **Software Engineer** undergraduate at UFRJ with a strong background in *
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[NeuraTrade](https://github.com/Cerne17/NeuraTrade)** | Unsupervised anomaly detection on B3 equities with an **LSTM autoencoder** and leakage-free walk-forward validation. | `Python` `Pandas` `Deep Learning` |
+| **Olha o Pesado** | Autonomous robot MVP built on an **Observer-pattern** architecture for vision, control and results. | `Python` `OOP` `Computer Vision` |
 | **SnippetVault** | A production-ready code snippet management platform with **RBAC** and **JWT Auth**. | `NestJS` `React` `MongoDB` `Docker` |
-| **Security ML** | Security analysis model with **95% accuracy** optimized for TPUs. | `Python` `Scikit-Learn` `Pandas` |
+| **Graph Theory Library** | Graph algorithms library written in modern C++. | `C++` |
+| **GuardAI (Security ML)** | Network security analysis model with **95% accuracy**, optimized for TPUs. | `Python` `Scikit-Learn` `Pandas` |
