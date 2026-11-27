@@ -28,7 +28,10 @@
   > Estudante de Engenharia Eletrônica e de Computação na UFRJ (ênfase em Computação) e estagiário de Engenharia de Software na **JGP**, onde trabalho com infraestrutura de dados de mercado financeiro.
   >
   > - 🔭 **Foco:** Engenharia de Software, Engenharia de Dados, Back-end e finanças quantitativas.
-  > - 💼 **Experiência:** JGP (dados de mercado), Fluxo Consultoria (Back-end com NestJS), pesquisa em ML no **GTA-UFRJ** e em Áudio 3D no **LISA-UFRJ** (🏅 Menção Honrosa na 15ª SIAc/UFRJ).
+  > - 💼 **Experiência:** JGP (dados de mercado) e Fluxo Consultoria (Back-end com NestJS).
+  > - 🧪 **Pesquisa:**
+  >   - 🛡️ **ML para segurança de redes** no **GTA-UFRJ**: bolsa RNP (GT-CampusEdge), com o GuardAI como produto final.
+  >   - 🎧 **Áudio espacial para web streaming** no **LISA-UFRJ**: bolsa PIBIC-CNPq, 🏅 **Menção Honrosa** na 15ª SIAc/UFRJ.
   > - 🌱 **Estudando:** Otimização de portfólios (Markowitz e algoritmos genéticos) e sistemas distribuídos.
   > - 📫 **Contato:** miguelcerne.dev@gmail.com
 </details>
@@ -40,7 +43,10 @@
 I'm an **Electrical and Computer Engineering** undergraduate at UFRJ (Computer track) and a **Software Engineering Intern at JGP**, working on financial markets data infrastructure. I like the intersection of **software engineering**, **data engineering** and **quantitative finance**: using data to solve finance problems and designing systems that can't afford to break.
 
 - 💼 At **JGP**, I build scrapers, data pipelines (Python + MongoDB), time-series charts for the internal data platform and daily monitoring of credit funds (FIDCs).
-- 🧪 Previously: back-end APIs with NestJS at **Fluxo Consultoria**, ML for network security at **GTA-UFRJ** (GuardAI, RNP) and spatial audio for web streaming at **LISA-UFRJ** (🏅 Honorable Mention at the 15th SIAc/UFRJ).
+- 🛠️ Previously, I built back-end APIs with **NestJS** at **Fluxo Consultoria**.
+- 🧪 **Research:**
+  - 🛡️ **ML for network security** at **GTA-UFRJ**: research scholarship from RNP (GT-CampusEdge), which resulted in **GuardAI**.
+  - 🎧 **Spatial audio for web streaming** at **LISA-UFRJ**: PIBIC-CNPq scholarship, 🏅 **Honorable Mention** at the 15th SIAc/UFRJ.
 - 🌱 Currently studying **portfolio optimization** (Markowitz vs. genetic algorithms under transaction costs) and **distributed systems**.
 - ⚡ Fun fact: I use **Neovim** (btw) and I'm a competitive programming enthusiast.
 - 📫 **How to reach me:** miguelcerne.dev@gmail.com
@@ -55,7 +61,7 @@ I'm an **Electrical and Computer Engineering** undergraduate at UFRJ (Computer t
 |:---:|:---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,ts,js,cpp" /> |
 | **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi" /> |
-| **Data & ML** | <img src="https://skillicons.dev/icons?i=sklearn,pytorch" /> `Pandas` `NumPy` |
+| **Data & ML** | <img src="https://skillicons.dev/icons?i=sklearn,pytorch" /> <br/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma" /> |
 | **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" /> |
 | **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,gitlab,linux,neovim,postman" /> |
