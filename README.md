@@ -74,8 +74,7 @@ I'm an **Electrical and Computer Engineering** undergraduate at UFRJ (Computer t
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[b3.cerne.pro](https://b3.cerne.pro)** | Investing platform for the Brazilian market: screening and rankings of stocks, REITs (FIIs), ETFs and crypto, portfolio tracking, **portfolio optimization** and **Monte Carlo simulations**. Also exposed as an **MCP server** for AI assistants. | `TypeScript` `Python` `MCP` |
 | **[NeuraTrade](https://github.com/Cerne17/NeuraTrade)** | Unsupervised anomaly detection on B3 equities with an **LSTM autoencoder** and leakage-free walk-forward validation. | `Python` `Pandas` `Deep Learning` |
-| **Olha o Pesado** | Autonomous robot MVP built on an **Observer-pattern** architecture for vision, control and results. | `Python` `OOP` `Computer Vision` |
-| **SnippetVault** | A production-ready code snippet management platform with **RBAC** and **JWT Auth**. | `NestJS` `React` `MongoDB` `Docker` |
-| **Graph Theory Library** | Graph algorithms library written in modern C++. | `C++` |
-| **GuardAI (Security ML)** | Network security analysis model with **95% accuracy**, optimized for TPUs. | `Python` `Scikit-Learn` `Pandas` |
+| **[Olha o Pesado](https://github.com/Cerne17/oop-olha-o-pesado)** | End-to-end system for an autonomous cargo robot guided by **computer vision**: firmware for two ESP32 boards, a Python host app with an **Observer-pattern** architecture, a binary protocol and a hardware-free emulator. | `Python` `C++` `ESP32` `PlatformIO` |
+| **[Graph Theory Library](https://github.com/Cerne17/graph-library-cpp)** | Dependency-free **C++17** graph library with interchangeable **adjacency list** and **adjacency matrix** representations behind one interface. Includes BFS/DFS, connected components, distances and exact/approximate diameter, with time and memory **benchmarks**. | `C++17` `Make` |
